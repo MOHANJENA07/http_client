@@ -1,0 +1,21 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+
+  <!-- Add User Form -->
+  <div class="card">
+    <h2>Add New User</h2>
+    <input type="text" placeholder="Name" [(ngModel)]="newUser.name">
+    <input type="email" placeholder="Email" [(ngModel)]="newUser.email">
+    <button (click)="addUser()">Add User</button>
+  </div>
+
+  <!-- User List -->
+  <div class="card">
+    <h2>Users List</h2>
+    <ul>
+      <li *ngFor="let user of users">
+        <b>{{ user.name }}</b> - {{ user.email }}
+      </li>
+    </ul>
+  </div>
+</div>
